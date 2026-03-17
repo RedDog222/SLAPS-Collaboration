@@ -1,4 +1,4 @@
-# Phelan Collaboration
+# SLAPS Collaboration
 
 **Shared workspace between two sovereign personal AI systems.**
 
